@@ -36,32 +36,43 @@ dns:
   - 223.5.5.5
   - 119.29.29.29
 proxies:
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: mobile.api.Event
-  network: grpc
+- password: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
   port: 443
-  server: 201.51.12.98
-  servername: vps3.nemnogogo.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-  name: 01｜  5.8M｜vless
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: mobile.api.Event
-  network: grpc
+  server: 135.126.21.107
+  sni: de2-balance.rezproffx.ru
+  tls: false
+  type: hysteria2
+  name: 01｜  4.9M｜hysteria2
+- cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   port: 443
-  server: 201.24.116.192
-  servername: vps3.nemnogogo.com
-  tls: true
-  type: vless
+  server: 47.254.143.169
+  type: ss
   udp: true
-  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-  name: 02｜  5.2M｜vless
+  name: 02｜  4.5M｜ss
+- type: vless
+  server: 172.67.67.89
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+  tls: true
+  servername: 1.proxy2.us.ci.
+  client-fingerprint: ios
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: 1.proxy2.us.ci.
+  name: 03｜  3.9M｜vless
+- password: 2902c46c8493
+  port: 443
+  server: er8u54dh.df6h451rh.xin
+  skip-cert-verify: true
+  sni: px.ads.linkedin.com
+  type: anytls
+  udp: true
+  name: 04｜  3.9M｜anytls
 - server: 37.16.74.45
   port: 8443
   type: vless
@@ -78,19 +89,64 @@ proxies:
     host: www.marktplaats.nl
     mode: auto
   udp: true
-  name: 03｜  3.7M｜vless
-- type: vless
-  server: vps3.nemnogogo.com
+  name: 05｜  3.9M｜vless
+- server: subgift2.gcorecdn.com
   port: 443
-  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-  udp: true
-  network: grpc
+  type: vless
+  uuid: 110d9853-0dea-46ba-b907-f9c243279d17
   tls: true
-  servername: vps3.nemnogogo.com
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: mobile.api.Event
-  name: 04｜  3.0M｜vless
+  flow: xtls-rprx-vision
+  encryption: mlkem768x25519plus.native.0rtt.qPh_KWjm9t90dKrWCj9WMQkZFpVdL7vGFcetJZwNAg4
+  servername: subgift2.gcorecdn.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /t.me-SubGift
+    headers:
+      Host: subgift2.gcorecdn.com
+  udp: true
+  name: 06｜  3.8M｜vless
+- type: vmess
+  network: http
+  server: 172.245.106.236
+  port: 52080
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+  skip-cert-verify: true
+  tls: false
+  udp: true
+  alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+  name: 07｜  3.8M｜vmess
+- type: hysteria
+  server: 62.210.124.132
+  port: 24667
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
+  name: 08｜  3.2M｜hysteria
+- type: anytls
+  server: rtifgjdr.df6h451rh.xin
+  port: 443
+  password: 2902c46c8493
+  tls: true
+  servername: docs.microsoft.com
+  sni: docs.microsoft.com
+  skip-cert-verify: true
+  name: 09｜  3.1M｜anytls
 - type: anytls
   server: ibsdsf.df6h451rh.xin
   port: 443
@@ -99,23 +155,16 @@ proxies:
   servername: docs.microsoft.com
   sni: docs.microsoft.com
   skip-cert-verify: true
-  name: 05｜  2.6M｜anytls
-- cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 47.254.143.169
-  type: ss
-  udp: true
-  name: 06｜  2.6M｜ss
-- type: anytls
-  server: sdf65h46wr.df6h451rh.xin
-  port: 443
+  name: 10｜  3.0M｜anytls
+- client-fingerprint: chrome
   password: 0324fbc29561
-  tls: true
-  servername: images.ctfassets.net
-  sni: images.ctfassets.net
+  port: 443
+  server: a54ge.df6h451rh.xin
   skip-cert-verify: true
-  name: 07｜  2.1M｜anytls
+  sni: docs.microsoft.com
+  type: anytls
+  udp: true
+  name: 11｜  2.8M｜anytls
 - type: anytls
   server: mfjh645drfj1dr6j5.df6h451rh.xin
   port: 443
@@ -125,47 +174,29 @@ proxies:
   sni: px.ads.linkedin.com
   skip-cert-verify: true
   client-fingerprint: chrome
-  name: 08｜  1.9M｜anytls
-- type: anytls
-  server: rtifgjdr.df6h451rh.xin
-  port: 443
-  password: 2902c46c8493
-  tls: true
-  servername: docs.microsoft.com
-  sni: docs.microsoft.com
+  name: 12｜  2.8M｜anytls
+- password: a6b0621c-92e2-4146-866a-8d59e419c494
+  port: 8443
+  server: gg.hua74.ggff.net
   skip-cert-verify: true
-  name: 09｜  1.5M｜anytls
-- client-fingerprint: chrome
-  password: 0324fbc29561
-  port: 443
-  server: a54ge.df6h451rh.xin
-  skip-cert-verify: true
-  sni: docs.microsoft.com
+  sni: gg.hua74.ggff.net
   type: anytls
   udp: true
-  name: 10｜  1.1M｜anytls
-- alterId: 0
-  cipher: auto
-  http-opts:
-    method: GET
-    path:
-    - /3x
-  network: http
-  port: 52080
-  server: 107.172.18.132
+  name: 13｜  2.2M｜anytls
+- type: hysteria
+  server: 137.175.82.41
+  port: 20022
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
   skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 2ceddc69-0f1a-44b2-b7b3-fd6674c3fc59
-  name: 11｜  1.1M｜vmess
-- password: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
-  port: 443
-  server: 135.126.21.106
-  sni: de1-balance.rezproffx.ru
-  tls: false
-  type: hysteria2
-  name: 12｜  0.9M｜hysteria2
+  alpn:
+  - h3
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
+  name: 14｜  1.8M｜hysteria
 - alpn:
   - h3
   auth_str: dongtaiwang.com
@@ -178,7 +209,25 @@ proxies:
   sni: ''
   type: hysteria
   up: '10'
-  name: 13｜  0.6M｜hysteria
+  name: 15｜  1.7M｜hysteria
+- auth: d088405a-7e24-48c7-851d-5a4b48aa9e2e
+  password: d088405a-7e24-48c7-851d-5a4b48aa9e2e
+  port: 34473
+  server: asb.arlozhang.qzz.io
+  skip-cert-verify: true
+  sni: asb.arlozhang.qzz.io
+  tls: false
+  type: hysteria2
+  name: 16｜  1.5M｜hysteria2
+- server: 56.10.145.63
+  port: 443
+  type: hysteria2
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  fingerprint: C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2
+  sni: www.bing.com
+  skip-cert-verify: true
+  name: 17｜  0.7M｜hysteria2
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -186,35 +235,43 @@ proxy-groups:
   - 🔯 故障转移
   - ♻️ 自动选择
   - DIRECT
-  - 01｜  5.8M｜vless
-  - 02｜  5.2M｜vless
-  - 03｜  3.7M｜vless
-  - 04｜  3.0M｜vless
-  - 05｜  2.6M｜anytls
-  - 06｜  2.6M｜ss
-  - 07｜  2.1M｜anytls
-  - 08｜  1.9M｜anytls
-  - 09｜  1.5M｜anytls
-  - 10｜  1.1M｜anytls
-  - 11｜  1.1M｜vmess
-  - 12｜  0.9M｜hysteria2
-  - 13｜  0.6M｜hysteria
+  - 01｜  4.9M｜hysteria2
+  - 02｜  4.5M｜ss
+  - 03｜  3.9M｜vless
+  - 04｜  3.9M｜anytls
+  - 05｜  3.9M｜vless
+  - 06｜  3.8M｜vless
+  - 07｜  3.8M｜vmess
+  - 08｜  3.2M｜hysteria
+  - 09｜  3.1M｜anytls
+  - 10｜  3.0M｜anytls
+  - 11｜  2.8M｜anytls
+  - 12｜  2.8M｜anytls
+  - 13｜  2.2M｜anytls
+  - 14｜  1.8M｜hysteria
+  - 15｜  1.7M｜hysteria
+  - 16｜  1.5M｜hysteria2
+  - 17｜  0.7M｜hysteria2
 - name: 🔯 故障转移
   type: fallback
   proxies: &id001
-  - 01｜  5.8M｜vless
-  - 02｜  5.2M｜vless
-  - 03｜  3.7M｜vless
-  - 04｜  3.0M｜vless
-  - 05｜  2.6M｜anytls
-  - 06｜  2.6M｜ss
-  - 07｜  2.1M｜anytls
-  - 08｜  1.9M｜anytls
-  - 09｜  1.5M｜anytls
-  - 10｜  1.1M｜anytls
-  - 11｜  1.1M｜vmess
-  - 12｜  0.9M｜hysteria2
-  - 13｜  0.6M｜hysteria
+  - 01｜  4.9M｜hysteria2
+  - 02｜  4.5M｜ss
+  - 03｜  3.9M｜vless
+  - 04｜  3.9M｜anytls
+  - 05｜  3.9M｜vless
+  - 06｜  3.8M｜vless
+  - 07｜  3.8M｜vmess
+  - 08｜  3.2M｜hysteria
+  - 09｜  3.1M｜anytls
+  - 10｜  3.0M｜anytls
+  - 11｜  2.8M｜anytls
+  - 12｜  2.8M｜anytls
+  - 13｜  2.2M｜anytls
+  - 14｜  1.8M｜hysteria
+  - 15｜  1.7M｜hysteria
+  - 16｜  1.5M｜hysteria2
+  - 17｜  0.7M｜hysteria2
   url: http://www.gstatic.com/generate_204
   interval: 120
 - name: ♻️ 自动选择
