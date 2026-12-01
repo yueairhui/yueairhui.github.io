@@ -36,20 +36,216 @@ dns:
   - 223.5.5.5
   - 119.29.29.29
 proxies:
-- server: 217.60.57.76
-  port: 8443
-  type: vless
-  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-  tls: true
+- cipher: 2022-blake3-chacha20-poly1305
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+  port: 443
+  server: 18.135.15.16
+  type: ss
+  udp: true
+  name: 01｜  4.9M｜ss
+- client-fingerprint: safari
   flow: xtls-rprx-vision
+  network: tcp
+  port: 443
   reality-opts:
-    public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
-    short-id: c41e35299956dfb4
-  servername: glyphs.larchstatic.com
-  client-fingerprint: firefox
+    public-key: KL_OXi6x4KXO7T4xJGhA83SJtXyWXIbskbuGpIcefWY
+    short-id: 6a9539c48b9dbf87
+  server: 13.141.36.43
+  servername: 31b300t.nl18.h1clayd.click
+  tls: true
+  type: vless
+  udp: true
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  xudp: true
+  name: 02｜  4.8M｜vless
+- client-fingerprint: firefox
+  encryption: none
+  flow: xtls-rprx-vision
+  network: tcp
+  port: 8465
+  reality-opts:
+    public-key: ecn2juhJ87YF78cjPmghdeqBENioim4jiXgIEaCa4VE
+    short-id: b4ce2cc61c33ec16
+  server: 5.222.5.234
+  servername: fi-edge.airlinesvpn.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 06209a84-62d1-46a9-b042-0759bf147c68
+  xudp: true
+  name: 03｜  4.3M｜vless
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: 380e705f175f
+  network: grpc
+  port: 443
+  reality-opts:
+    public-key: LMiO1b7zVtDlfq-UTMF5kH-t7ZSpSXFZtfHyzpuaakw
+    short-id: 95ce98cc858148a4
+  server: daa46eg.nl1.h1clayd.click
+  servername: daa46eg.nl1.h1clayd.click
+  tls: true
+  type: vless
+  udp: true
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  xudp: true
+  name: 04｜  4.0M｜vless
+- type: vless
+  server: 31.58.212.76
+  port: 8443
+  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: frames.larchstatic.com
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  reality-opts:
+    public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
+    short-id: 8c5d1aac44870976
+  name: 05｜  3.9M｜vless
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: df97e0be0d84
+  network: grpc
+  port: 443
+  reality-opts:
+    public-key: ZT7jFrVK18lKfTYBoht7frfoK66Uqbt1Venu9wgLn1w
+    short-id: 5cbfeb6eeec6c9d0
+  server: 85d9e9g.pl17.h1clayd.shop
+  servername: 85d9e9g.pl17.h1clayd.shop
+  tls: true
+  type: vless
+  udp: true
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  xudp: true
+  name: 06｜  3.5M｜vless
+- server: 137.175.6.15
+  port: 443
+  type: vless
+  uuid: 2ff1811e-b948-43c4-8f43-2f0f004ced75
+  tls: true
+  tfo: false
+  flow: xtls-rprx-vision
+  skip-cert-verify: true
+  reality-opts:
+    public-key: -qa2Za31RKcgj6UhFXJAycyZlgZv1MTk813TKCajSnU
+    short-id: 757dc37bbfc27a79
+  servername: www.apple.com
+  client-fingerprint: chrome
   network: tcp
   udp: true
-  name: 01｜  0.7M｜vless
+  name: 07｜  3.4M｜vless
+- server: 45.86.158.248
+  port: 443
+  type: vless
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  tls: true
+  reality-opts:
+    public-key: _NYsDQ9L1VzkIq24rFHS6jhqZS-0MoWnH1niOwlon1U
+    short-id: 5f848932f8ec5dcd
+  servername: 878a3bx.pl17.h1clayd.shop
+  client-fingerprint: firefox
+  network: xhttp
+  xhttp-opts:
+    path: /405a9161442e
+    host: 878a3bx.pl17.h1clayd.shop
+  udp: true
+  name: 08｜  3.0M｜vless
+- type: vless
+  network: ws
+  server: 43.255.156.18
+  port: 8443
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  servername: senflarelink-node-8f0f7s.pages.dev
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: senflarelink-node-8f0f7s.pages.dev
+    path: /flow=
+  name: 09｜  2.5M｜vless
+- password: 2902c46c8493
+  port: 443
+  server: er8u54dh.df6h451rh.xin
+  skip-cert-verify: true
+  sni: px.ads.linkedin.com
+  type: anytls
+  udp: true
+  name: 10｜  2.5M｜anytls
+- type: hysteria
+  server: 137.175.82.41
+  port: 20022
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
+  name: 11｜  2.5M｜hysteria
+- alpn:
+  - h3
+  auth_str: dongtaiwang.com
+  down: '20'
+  obfs: ''
+  port: 20022
+  protocol: ''
+  server: 137.175.82.43
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  up: '20'
+  name: 12｜  2.3M｜hysteria
+- server: free.fugui.lol
+  port: 47396
+  type: vless
+  uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
+  flow: xtls-rprx-vision
+  tls: true
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  servername: swdist.apple.com
+  reality-opts:
+    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+    short-id: fa514b83
+  network: tcp
+  udp: true
+  name: 13｜  1.4M｜vless
+- client-fingerprint: chrome
+  password: 2902c46c8493
+  port: 443
+  server: rtifgjdr.df6h451rh.xin
+  skip-cert-verify: true
+  sni: docs.microsoft.com
+  type: anytls
+  udp: true
+  name: 14｜  1.4M｜anytls
+- client-fingerprint: chrome
+  password: 2902c46c8493
+  port: 443
+  server: ibsdsf.df6h451rh.xin
+  skip-cert-verify: true
+  sni: docs.microsoft.com
+  type: anytls
+  udp: true
+  name: 15｜  1.1M｜anytls
+- client-fingerprint: chrome
+  password: 0324fbc29561
+  port: 443
+  server: a54ge.df6h451rh.xin
+  skip-cert-verify: true
+  sni: docs.microsoft.com
+  type: anytls
+  udp: true
+  name: 16｜  0.7M｜anytls
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -57,11 +253,41 @@ proxy-groups:
   - 🔯 故障转移
   - ♻️ 自动选择
   - DIRECT
-  - 01｜  0.7M｜vless
+  - 01｜  4.9M｜ss
+  - 02｜  4.8M｜vless
+  - 03｜  4.3M｜vless
+  - 04｜  4.0M｜vless
+  - 05｜  3.9M｜vless
+  - 06｜  3.5M｜vless
+  - 07｜  3.4M｜vless
+  - 08｜  3.0M｜vless
+  - 09｜  2.5M｜vless
+  - 10｜  2.5M｜anytls
+  - 11｜  2.5M｜hysteria
+  - 12｜  2.3M｜hysteria
+  - 13｜  1.4M｜vless
+  - 14｜  1.4M｜anytls
+  - 15｜  1.1M｜anytls
+  - 16｜  0.7M｜anytls
 - name: 🔯 故障转移
   type: fallback
   proxies: &id001
-  - 01｜  0.7M｜vless
+  - 01｜  4.9M｜ss
+  - 02｜  4.8M｜vless
+  - 03｜  4.3M｜vless
+  - 04｜  4.0M｜vless
+  - 05｜  3.9M｜vless
+  - 06｜  3.5M｜vless
+  - 07｜  3.4M｜vless
+  - 08｜  3.0M｜vless
+  - 09｜  2.5M｜vless
+  - 10｜  2.5M｜anytls
+  - 11｜  2.5M｜hysteria
+  - 12｜  2.3M｜hysteria
+  - 13｜  1.4M｜vless
+  - 14｜  1.4M｜anytls
+  - 15｜  1.1M｜anytls
+  - 16｜  0.7M｜anytls
   url: http://www.gstatic.com/generate_204
   interval: 120
 - name: ♻️ 自动选择
