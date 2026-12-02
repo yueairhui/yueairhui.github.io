@@ -36,119 +36,181 @@ dns:
   - 223.5.5.5
   - 119.29.29.29
 proxies:
-- server: 13.143.133.204
-  port: 443
-  type: hysteria2
-  password: 89a4df1a-9b59-42e9-8dea-f859b0161d29
-  auth: 89a4df1a-9b59-42e9-8dea-f859b0161d29
-  sni: node.unlocknet.store
-  skip-cert-verify: true
-  name: 01｜  3.1M｜hysteria2
-- alterId: 0
-  cipher: auto
-  http-opts:
-    method: GET
-    path:
-    - /3x
-  network: http
-  port: 52080
-  server: 107.172.18.132
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 2ceddc69-0f1a-44b2-b7b3-fd6674c3fc59
-  name: 02｜  2.1M｜vmess
-- server: data5.inboxlv.app
-  port: 443
-  type: vless
-  uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
-  servername: data5.inboxlv.app
-  client-fingerprint: firefox
-  network: tcp
-  udp: true
-  name: 03｜  2.0M｜vless
 - alpn:
-  - h2
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: vpn-status
-  network: grpc
-  password: 2825c5db-45a2-4ee1-a6d7-122ab188e6f8
-  port: 20455
-  server: 84.32.185.8
-  skip-cert-verify: false
-  sni: w-mebel.pro
-  type: trojan
-  udp: true
-  name: 04｜  2.0M｜trojan
-- server: 109.104.153.43
-  port: 33336
-  type: ssr
-  cipher: chacha20-ietf
-  password: dongtaiwang.com
-  protocol: auth_chain_a
-  obfs: tls1.2_ticket_auth
-  protocolparam: ''
-  obfsparam: ''
-  udp: true
-  name: 05｜  1.9M｜ssr
-- down: ''
-  fingerprint: ''
-  obfs: salamander
-  obfs-password: ovhugc2itg9w5jyx
-  password: 71rv8razg7dylovi
-  port: 30000
-  server: 128.140.7.223
-  skip-cert-verify: false
-  sni: dash.mahdighofran.xyz
-  type: hysteria2
-  up: ''
-  name: 06｜  1.8M｜hysteria2
-- server: 13.143.167.51
-  port: 443
-  type: vless
-  uuid: 86baf393-1d50-44f2-ad6e-0bf0089fd334
-  tls: true
-  alpn:
+  - h3
+  auth_str: dongtaiwang.com
+  down: '55'
+  obfs: ''
+  port: 36699
+  protocol: ''
+  server: 163.172.117.163
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  up: '11'
+  name: 01｜  4.8M｜hysteria
+- alpn:
+  - h3
   - h2
   - http/1.1
-  servername: de3.vpsphones.site
-  client-fingerprint: edge
-  network: xhttp
-  xhttp-opts:
-    path: /y64dg77dnk7xzr5k
-    mode: auto
-  udp: true
-  name: 07｜  1.8M｜vless
-- client-fingerprint: chrome
+  client-fingerprint: ios
   encryption: none
-  grpc-opts:
-    grpc-service-name: v17-bebebera-globalinetforallalwaysandneverbanyoubelieveme-com
-  network: grpc
-  port: 8443
-  server: 159.194.197.39
-  servername: v17.bebebera.globalinetforallalwaysandneverbanyoubelieveme.com
+  network: ws
+  port: 443
+  server: 172.67.67.89
+  servername: 1.proxy2.us.ci.
   tls: true
   type: vless
   udp: true
-  uuid: f292f543-0e0c-4e36-9b38-970c50dac445
+  uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+  ws-opts:
+    headers:
+      Host: 1.proxy2.us.ci.
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/61.0.3163.100 Safari/537.36
+    path: /?ed=2560
   xudp: true
-  name: 08｜  1.6M｜vless
-- type: anytls
-  server: 5641sdds.df6h451rh.xin
+  name: 02｜  4.8M｜vless
+- server: 179.254.166.8
   port: 443
-  password: 0324fbc29561
+  type: vless
+  uuid: ae63fc82-33cf-4e57-abf1-431067ee54ff
   tls: true
-  servername: images.ctfassets.net
-  sni: images.ctfassets.net
-  skip-cert-verify: true
+  servername: rankbackoff.cleanfoodshop.org
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
+  udp: true
+  name: 03｜  4.5M｜vless
+- server: bounded-crammed.video-streams.org
+  port: 443
+  type: vless
+  uuid: 7430b11a-3b3e-4806-9a44-638caf36cabb
+  tls: true
+  servername: bounded-crammed.video-streams.org
   client-fingerprint: chrome
-  name: 09｜  1.6M｜anytls
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: bounded-crammed.video-streams.org
+  udp: true
+  name: 04｜  4.1M｜vless
+- client-fingerprint: chrome
+  network: ws
+  port: 443
+  server: guessable-turnpikes.cdn-content.com
+  servername: guessable-turnpikes.cdn-content.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: aaca0219-87e0-4cb8-b5c8-dd61f0dc4978
+  ws-opts:
+    headers:
+      Host: guessable-turnpikes.cdn-content.com
+      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/57.0.2987.133 Safari/537.36
+    path: /ws
+  xudp: true
+  name: 05｜  4.0M｜vless
+- client-fingerprint: chrome
+  encryption: none
+  network: ws
+  port: 2083
+  server: 172.67.74.177
+  servername: edge.yzkvm.top
+  tls: true
+  type: vless
+  udp: true
+  uuid: bba95b1f-f48c-454b-897b-a6c6bc307df1
+  ws-opts:
+    headers:
+      Host: edge.yzkvm.top
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/57.0.2987.133 Safari/537.36
+    path: /
+  xudp: true
+  name: 06｜  4.0M｜vless
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  network: tcp
+  port: 38006
+  reality-opts:
+    public-key: 42OVsEgJaBSQelo5v7QuTmtc8gU1qYLIUV0_q6zMdG8
+    short-id: c8ec6ffb
+  server: vl-x1.qz10086.top
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: d235ad20-8f30-441e-871e-ee2695e4c430
+  xudp: true
+  name: 07｜  3.9M｜vless
+- server: grimness-backlogs.cdn-content.com
+  port: 443
+  type: vless
+  uuid: f1646667-a135-4246-9a9a-de0c53b0dc8d
+  tls: true
+  alpn:
+  - http/1.1
+  servername: grimness-backlogs.cdn-content.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: grimness-backlogs.cdn-content.com
+  udp: true
+  name: 08｜  3.8M｜vless
+- client-fingerprint: chrome
+  network: ws
+  port: 443
+  server: vless3.gem-audio2.us.ci
+  servername: vless3.gem-audio2.us.ci
+  tls: true
+  type: vless
+  udp: true
+  uuid: f14f0e7d-bcb0-416b-855a-17344b0242b9
+  ws-opts:
+    headers:
+      Host: ''
+      User-Agent: Mozilla/5.0 (Windows NT 10.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.102 Safari/537.36
+    path: /
+  xudp: true
+  name: 09｜  3.7M｜vless
+- client-fingerprint: chrome
+  network: ws
+  port: 443
+  server: ghosts-spasm.quick-cdn.net
+  servername: ghosts-spasm.quick-cdn.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5d76bd7c-d538-432f-a7d8-9be364427a19
+  ws-opts:
+    headers:
+      Host: ghosts-spasm.quick-cdn.net
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/51.0.2704.63 Safari/537.36
+    path: /ws
+  xudp: true
+  name: 10｜  3.7M｜vless
+- fingerprint: ''
+  password: 2902c46c8493
+  port: 443
+  server: rtifgjdr.df6h451rh.xin
+  skip-cert-verify: true
+  sni: docs.microsoft.com
+  type: anytls
+  udp: true
+  username: 2902c46c8493
+  name: 11｜  3.4M｜anytls
+- password: 2902c46c8493
+  port: 443
+  server: er8u54dh.df6h451rh.xin
+  skip-cert-verify: true
+  sni: px.ads.linkedin.com
+  type: anytls
+  udp: true
+  name: 12｜  3.0M｜anytls
 - type: anytls
   server: ibsdsf.df6h451rh.xin
   port: 443
@@ -157,29 +219,47 @@ proxies:
   servername: docs.microsoft.com
   sni: docs.microsoft.com
   skip-cert-verify: true
-  name: 10｜  1.5M｜anytls
-- server: 217.60.57.76
-  port: 8443
-  type: vless
-  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
-    short-id: c41e35299956dfb4
-  servername: glyphs.larchstatic.com
-  client-fingerprint: firefox
-  network: tcp
-  udp: true
-  name: 11｜  1.2M｜vless
-- password: 2902c46c8493
+  name: 13｜  3.0M｜anytls
+- type: anytls
+  server: a54ge.df6h451rh.xin
   port: 443
-  server: er8u54dh.df6h451rh.xin
+  password: 0324fbc29561
+  tls: true
+  servername: docs.microsoft.com
+  sni: docs.microsoft.com
   skip-cert-verify: true
-  sni: px.ads.linkedin.com
-  type: anytls
+  client-fingerprint: chrome
+  name: 14｜  1.8M｜anytls
+- type: hysteria
+  server: 137.175.82.42
+  port: 20022
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '20'
+  down: '20'
+  auth-str: dongtaiwang.com
+  name: 15｜  1.7M｜hysteria
+- alterId: 0
+  cipher: auto
+  network: ws
+  port: 16622
+  server: m.cnmjin.net
+  skip-cert-verify: false
+  tls: false
+  type: vmess
   udp: true
-  name: 12｜  0.7M｜anytls
+  uuid: b49af8c9-0cf1-4212-8ed8-35b70d9f2cf4
+  ws-opts:
+    headers:
+      Host: 3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com
+    path: /
+  xudp: true
+  name: 16｜  1.4M｜vmess
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -187,33 +267,41 @@ proxy-groups:
   - 🔯 故障转移
   - ♻️ 自动选择
   - DIRECT
-  - 01｜  3.1M｜hysteria2
-  - 02｜  2.1M｜vmess
-  - 03｜  2.0M｜vless
-  - 04｜  2.0M｜trojan
-  - 05｜  1.9M｜ssr
-  - 06｜  1.8M｜hysteria2
-  - 07｜  1.8M｜vless
-  - 08｜  1.6M｜vless
-  - 09｜  1.6M｜anytls
-  - 10｜  1.5M｜anytls
-  - 11｜  1.2M｜vless
-  - 12｜  0.7M｜anytls
+  - 01｜  4.8M｜hysteria
+  - 02｜  4.8M｜vless
+  - 03｜  4.5M｜vless
+  - 04｜  4.1M｜vless
+  - 05｜  4.0M｜vless
+  - 06｜  4.0M｜vless
+  - 07｜  3.9M｜vless
+  - 08｜  3.8M｜vless
+  - 09｜  3.7M｜vless
+  - 10｜  3.7M｜vless
+  - 11｜  3.4M｜anytls
+  - 12｜  3.0M｜anytls
+  - 13｜  3.0M｜anytls
+  - 14｜  1.8M｜anytls
+  - 15｜  1.7M｜hysteria
+  - 16｜  1.4M｜vmess
 - name: 🔯 故障转移
   type: fallback
   proxies: &id001
-  - 01｜  3.1M｜hysteria2
-  - 02｜  2.1M｜vmess
-  - 03｜  2.0M｜vless
-  - 04｜  2.0M｜trojan
-  - 05｜  1.9M｜ssr
-  - 06｜  1.8M｜hysteria2
-  - 07｜  1.8M｜vless
-  - 08｜  1.6M｜vless
-  - 09｜  1.6M｜anytls
-  - 10｜  1.5M｜anytls
-  - 11｜  1.2M｜vless
-  - 12｜  0.7M｜anytls
+  - 01｜  4.8M｜hysteria
+  - 02｜  4.8M｜vless
+  - 03｜  4.5M｜vless
+  - 04｜  4.1M｜vless
+  - 05｜  4.0M｜vless
+  - 06｜  4.0M｜vless
+  - 07｜  3.9M｜vless
+  - 08｜  3.8M｜vless
+  - 09｜  3.7M｜vless
+  - 10｜  3.7M｜vless
+  - 11｜  3.4M｜anytls
+  - 12｜  3.0M｜anytls
+  - 13｜  3.0M｜anytls
+  - 14｜  1.8M｜anytls
+  - 15｜  1.7M｜hysteria
+  - 16｜  1.4M｜vmess
   url: http://www.gstatic.com/generate_204
   interval: 120
 - name: ♻️ 自动选择
